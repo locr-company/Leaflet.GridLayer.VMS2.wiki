@@ -54,7 +54,7 @@ And here's the HTML source for the example above showing how to integrate the LO
 
         let vms2Layer = L.gridLayer.vms2({
             attribution: '&copy; <a href="https://maps.locr.com">LOCR</a>/<a href="https://osm.org/copyright">OpenStreetMap</a>/<a href="https://leafletjs.com/">Leaflet</a>',
-            accessKey: 'd0570ccc-bd3d-4a71-93ea-838b080b55fc', // <- Replace this with your valid LOCR VMS2 access key.
+            accessKey: 'myAccessKey', // <- Replace this with your valid LOCR VMS2 access key.
             style: '4502'
         }).addTo(map);
     </script>
