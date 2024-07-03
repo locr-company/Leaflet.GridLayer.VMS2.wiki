@@ -3,17 +3,18 @@
 
 It uses tiled vector data processed from [OpenStreetMap](https://www.openstreetmap.org/) and [Blue Marble Next Generation/SRTM, NASA](https://earthobservatory.nasa.gov/) to show and create print quality images of individually styled maps. Also custom GeoJSON data can be added to the map as well. Tiles and images will be rendered on the client machine so that there's almost no limit in map styling possibilities.
 
-![Print quality map of sicily](https://github.com/locr-company/Leaflet.GridLayer.VMS2/assets/174459247/e4481e6e-41d6-45d0-bf12-3aaf5532b13a)
-*A print quality map of sicily created by the VMS using LOCR style `4504`*
-
-Just take a look at the [other examples](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki/Home/_edit#examples) as well.
+Just take a look at the [examples](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki/Home/_edit#examples).
 
 # Prerequisites
 `Leaflet.Gridlayer.VMS2` requires a modern browser rendering engine ([WebKit, Blink, Gecko](https://en.wikipedia.org/wiki/Comparison_of_browser_engines)) to be fully functional for supporting all features. 
 
 # Quickstart
-Here's a simple HTML source with a full screen Leaflet map as an example how to integrate the LOCR VMS2 extension. Please note that you have to replace `myAccessKey` with your valid LOCR VMS2 key. Please refer to the [documentation](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki/Home/_edit#documentation) on how to obtain the key.
-```html
+A first example:
+![simple](https://github.com/locr-company/Leaflet.GridLayer.VMS2/assets/174459247/04320912-bfa4-41b1-8659-7dcf98315cca)
+
+And here's the HTML source for the example above showing how to integrate the LOCR VMS2 extension. Please note that you have to replace `myAccessKey` with your valid LOCR VMS2 key. Please refer to the [documentation](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki/Home/_edit#documentation) on how to obtain the key.
+
+```
 <!DOCTYPE html>
 <html>
 
@@ -45,14 +46,16 @@ Here's a simple HTML source with a full screen Leaflet map as an example how to 
         import 'https://vms2.locr.com/api/vms2/Leaflet.GridLayer.VMS2.js';
 
         let map = L.map('map', {
-            attribution: '&copy; <a href="https://maps.locr.com">LOCR</a>/<a href="https://osm.org/copyright">OpenStreetMap</a>/<a href="https://leafletjs.com/">Leaflet</a>',
-
             minZoom: 0,
             maxZoom: 19
-        }).setView([40.74264002709531, -73.98107528686525], 12);
+        }).setView([37.45523781879053, 14.026794433593752], 9);
+
+        map.attributionControl.setPrefix('');
 
         let vms2Layer = L.gridLayer.vms2({
-            accessKey: 'myAccessKey' // <- Replace this with your valid LOCR VMS2 access key.
+            attribution: '&copy; <a href="https://maps.locr.com">LOCR</a>/<a href="https://osm.org/copyright">OpenStreetMap</a>/<a href="https://leafletjs.com/">Leaflet</a>',
+            accessKey: 'd0570ccc-bd3d-4a71-93ea-838b080b55fc', // <- Replace this with your valid LOCR VMS2 access key.
+            style: '4502'
         }).addTo(map);
     </script>
 </head>
