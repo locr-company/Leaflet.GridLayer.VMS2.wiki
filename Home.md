@@ -1,10 +1,10 @@
 # Synopsis
-`Leaflet.Gridlayer.VMS2` is a [Leaflet GridLayer](https://leafletjs.com/reference.html#gridlayer) extension for the [Leaflet Javascript library for interactive maps](https://leafletjs.com/).
+`Leaflet.Gridlayer.VMS2` is a [Leaflet GridLayer](https://leafletjs.com/reference.html#gridlayer) extension for the [Leaflet Javascript library for interactive maps](https://leafletjs.com/). `VMS2` is an abbreviation for _Vector Map Server 2_.
 
-It uses data processed from [OpenStreetMap](https://www.openstreetmap.org/) and [Blue Marble Next Generation/SRTM, NASA](https://earthobservatory.nasa.gov/) to show and create print quality images of individually styled maps.
+It uses tiled vector data processed from [OpenStreetMap](https://www.openstreetmap.org/) and [Blue Marble Next Generation/SRTM, NASA](https://earthobservatory.nasa.gov/) to show and create print quality images of individually styled maps. Also custom GeoJSON data can be added to the map as well. Tiles and images will be rendered on the client machine so that there's almost no limit in map styling possibilities.
 
 ![Print quality map of sicily](https://github.com/locr-company/Leaflet.GridLayer.VMS2/assets/174459247/e4481e6e-41d6-45d0-bf12-3aaf5532b13a)
-*Print quality map of sicily*
+*A print quality map of sicily created by the VMS2*
 
 # Quickstart
 Here's a simple HTML source with a full screen Leaflet map as an example how to integrate the LOCR VMS2 extension. Please note that you have to replace `mySecretAccessKey` with your valid LOCR VMS2 key.
@@ -13,7 +13,7 @@ Here's a simple HTML source with a full screen Leaflet map as an example how to 
 <html>
 
 <head>
-    <title>VMS simple example</title>
+    <title>VMS2 simple example</title>
 
     <meta charset='utf-8' />
     <meta name='viewport' content='width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no' />
@@ -58,4 +58,4 @@ Here's a simple HTML source with a full screen Leaflet map as an example how to 
 
 </html>
 ```
-[simple.html](https://maps.locr.com/vms2_wiki_examples/simple.html)
+Link: [simple.html](https://maps.locr.com/vms2_wiki_examples/simple.html)
