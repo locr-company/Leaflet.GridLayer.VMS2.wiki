@@ -9,10 +9,11 @@ Just take a look at the [examples](https://github.com/locr-company/Leaflet.GridL
 `Leaflet.Gridlayer.VMS2` requires a modern browser rendering engine ([WebKit, Blink, Gecko](https://en.wikipedia.org/wiki/Comparison_of_browser_engines)) to be fully functional for supporting all features. 
 
 # Quickstart
-A first example:
+A first [simple example](https://maps.locr.com/vms2_wiki_examples/simple.html):
+
 ![simple](https://github.com/locr-company/Leaflet.GridLayer.VMS2/assets/174459247/04320912-bfa4-41b1-8659-7dcf98315cca)
 
-And here's the HTML source for the example above showing how to integrate the LOCR VMS2 extension. Please note that you have to replace `myAccessKey` with your valid LOCR VMS2 key. Please refer to the [documentation](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki/Home/_edit#documentation) on how to obtain the key.
+Here's the HTML source for the example above showing how to integrate the LOCR VMS2 extension. Please note that you have to replace `myAccessKey` with your valid LOCR VMS2 key. Please refer to the [documentation](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki/Home/_edit#documentation) on how to obtain the key.
 
 ```
 <!DOCTYPE html>
@@ -66,7 +67,6 @@ And here's the HTML source for the example above showing how to integrate the LO
 
 </html>
 ```
-Link: [simple.html](https://maps.locr.com/vms2_wiki_examples/simple.html)
 
 # Documentation
 
