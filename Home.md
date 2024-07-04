@@ -3,7 +3,7 @@
 
 It uses tiled vector data processed from [OpenStreetMap](https://www.openstreetmap.org/) and [Blue Marble Next Generation/SRTM, NASA](https://earthobservatory.nasa.gov/) to show and create print quality images of individually styled maps. Also custom GeoJSON data can be added to the map as well. Tiles and images will be rendered on the client machine so that there's almost no limit in map styling possibilities.
 
-Just take a look at the [examples](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki/Home/#examples).
+Just take a look at the [examples](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#examples).
 
 # License
 
@@ -15,7 +15,7 @@ A first [simple example](https://maps.locr.com/vms2_wiki_examples/simple.html):
 
 ![simple](https://github.com/locr-company/Leaflet.GridLayer.VMS2/assets/174459247/04320912-bfa4-41b1-8659-7dcf98315cca)
 
-Here's the HTML source for the example above showing how to integrate the LOCR VMS2 extension. Please note that you have to replace `myAccessKey` with your valid LOCR VMS2 key. Please refer to the [documentation](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki/Home/#documentation) on how to obtain the key.
+Here's the HTML source for the example above showing how to integrate the LOCR VMS2 extension. Please note that you have to replace `myAccessKey` with your valid LOCR VMS2 key. Please refer to the [documentation](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#documentation) on how to obtain the key.
 
 ```
 <!DOCTYPE html>
@@ -95,7 +95,7 @@ let vms2Layer = L.gridLayer.vms2({
 | Option | Type | Default | Description |
 | :- | :- | :- | :- |
 | `accessKey` | String | `''` | The VMS2 tile data access key. [Contact the LOCR team](https://maps.locr.com/en/contact) to obtain it. |
-| `style` | String \| JSON | `'4201'` | A predefined LOCR [map style ID](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki/Home/#locr-styles) or a [custom style](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki/Home/#custom-style) definition in the JSON format. |
+| `style` | String \| JSON | `'4201'` | A predefined LOCR [map style ID](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#locr-styles) or a [custom style](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#custom-styles) definition in the JSON format. |
 | `mapScale` | Number | `1` | Scaling factor for map display to simulate a bigger or smaller screen to retain the map area and visual style to fit in the Leaflet container. |
 | `objectsScale` | Number | `1` | Dynamic style modifier. Scaling factor to scale the width of lines and the sizes of text and icon elements. |
 | `detailOffset` | Number | `0` | Dynamic style modifier. Offset to be added to each layer style detail setting. |
@@ -107,9 +107,9 @@ let vms2Layer = L.gridLayer.vms2({
 
 ## Map styles
 
-### LOCR map styles
+### LOCR styles
 
-### Custom map style
+### Custom styles
 
 
 
