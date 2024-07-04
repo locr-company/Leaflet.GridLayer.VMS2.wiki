@@ -8,6 +8,8 @@ Just take a look at the [examples](https://github.com/locr-company/Leaflet.GridL
 # Prerequisites
 `Leaflet.Gridlayer.VMS2` requires a modern browser rendering engine ([WebKit, Blink, Gecko](https://en.wikipedia.org/wiki/Comparison_of_browser_engines)) to be fully functional for supporting all features. 
 
+# License
+
 # Quickstart
 A first [simple example](https://maps.locr.com/vms2_wiki_examples/simple.html):
 
