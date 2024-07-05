@@ -11,11 +11,8 @@ Just take a look at the [examples](https://github.com/locr-company/Leaflet.GridL
 `Leaflet.Gridlayer.VMS2` requires a modern browser rendering engine ([WebKit, Blink, Gecko](https://en.wikipedia.org/wiki/Comparison_of_browser_engines)) to be fully functional for supporting all features. 
 
 # Quickstart
-A first [simple example](https://maps.locr.com/vms2_wiki_examples/simple.html):
 
-![simple](https://github.com/locr-company/Leaflet.GridLayer.VMS2/assets/174459247/04320912-bfa4-41b1-8659-7dcf98315cca)
-
-Here's the HTML source for the example above showing how to integrate the _LOCR VMS2_ extension. Please note that you have to replace `myAccessKey` with your valid _LOCR VMS2_ access key. Please refer to the [documentation](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#documentation) on how to obtain the key.
+Here's the HTML source for a [simple example](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#simple) showing how to integrate the _LOCR VMS2_ extension. Please note that you have to replace `myAccessKey` with your valid _LOCR VMS2_ access key. Please refer to the [documentation](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#documentation) on how to obtain the key.
 
 ```
 <!DOCTYPE html>
@@ -126,6 +123,10 @@ let vms2Layer = L.gridLayer.vms2({
 # Examples
 
 ## Simple
+
+A first [simple example](https://maps.locr.com/vms2_wiki_examples/simple.html):
+
+![simple](https://github.com/locr-company/Leaflet.GridLayer.VMS2/assets/174459247/04320912-bfa4-41b1-8659-7dcf98315cca)
 
 ## Map image creation
 
