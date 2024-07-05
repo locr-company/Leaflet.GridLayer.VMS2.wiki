@@ -84,7 +84,7 @@ import 'https://vms2.locr.com/api/vms2/Leaflet.GridLayer.VMS2.js';
 
 | Factory | Description |
 | :- | :- |
-| `L.gridLayer.vms2(<options>)` | Creates and returns a _LOCR VMS2_ map layer for the Leaflet map container. |
+| `L.gridLayer.vms2(<options>)` | Creates and returns a _LOCR VMS2_ map layer object for the Leaflet map container. |
 
 | Option | Type | Default | Description |
 | :- | :- | :- | :- |
@@ -96,7 +96,7 @@ import 'https://vms2.locr.com/api/vms2/Leaflet.GridLayer.VMS2.js';
 | `zoomRangeOffset` | Number | `0` | Dynamic style modifier. Negative values will lower the `zoom_range` parameter values for each layer style.  |
 | `allowedMapArea` | Boolean | `false` | Defines if a map will be created without having text and icons cropped by the border. Use `true` for creating printable maps. |
 
-After creating the Leaflet map object you have to create and add the VMS2 layer:
+After creating the Leaflet map object you have to create and add the _LOCR VMS2_ map layer object:
 ```js
 let vms2Layer = L.gridLayer.vms2({
     accessKey: 'myAccessKey' // <- Replace this with your valid LOCR VMS2 access key.
@@ -126,14 +126,15 @@ let vms2Layer = L.gridLayer.vms2({
 
 ## Simple
 
-[simple.html](https://maps.locr.com/vms2_wiki_examples/simple.html):
+A simple Leaflet integration for interactive maps example: [simple.html](https://maps.locr.com/vms2_wiki_examples/simple.html).
 
 ![simple](https://github.com/locr-company/Leaflet.GridLayer.VMS2/assets/174459247/04320912-bfa4-41b1-8659-7dcf98315cca)
 
 ## Map image creation
 
-[image.html](https://maps.locr.com/vms2_wiki_examples/image.html):
+Creating printable images example: [image.html](https://maps.locr.com/vms2_wiki_examples/image.html).
 
+![image](https://github.com/locr-company/Leaflet.GridLayer.VMS2/assets/174459247/e922bef5-f7e7-49ad-ac10-1f3933df8748)
 
 ## Map scaling
 
