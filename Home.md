@@ -123,7 +123,7 @@ let vms2Layer = L.gridLayer.vms2({
 
 ## Simple
 
-A simple Leaflet integration for interactive maps example: [simple.html](https://maps.locr.com/vms2_wiki_examples/simple.html).
+A simple Leaflet integration for interactive maps: [simple.html](https://maps.locr.com/vms2_wiki_examples/simple.html).
 
 ![simple](https://github.com/locr-company/Leaflet.GridLayer.VMS2/assets/174459247/04320912-bfa4-41b1-8659-7dcf98315cca)
 
@@ -131,7 +131,7 @@ A simple Leaflet integration for interactive maps example: [simple.html](https:/
 
 ## Map image creation
 
-Creating printable images example without instantiating a Leaflet map container: [image.html](https://maps.locr.com/vms2_wiki_examples/image.html).
+Creating printable images without instantiating a Leaflet map container: [image.html](https://maps.locr.com/vms2_wiki_examples/image.html).
 
 ![image](https://github.com/locr-company/Leaflet.GridLayer.VMS2/assets/174459247/e922bef5-f7e7-49ad-ac10-1f3933df8748)
 
