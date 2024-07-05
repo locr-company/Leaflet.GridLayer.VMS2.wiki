@@ -110,6 +110,16 @@ let vms2Layer = L.gridLayer.vms2({
 | Option | Type | Default | Description |
 | :- | :- | :- | :- |
 | `dpi` | Number | `72` | Map image resolution. Typically `300` for print quality maps. |
+| `latitudeMin` | Number | | Minimum Latitude of the map bounding box. |
+| `longitudeMin` | Number | | Minimum Longitude of the map bounding box. |
+| `latitudeMax` | Number | | Maximum Latitude of the map bounding box. |
+| `longitudeMax` | Number | | Maximum Longitude of the map bounding box. |
+| `width` | Number | | Image width in pixels. |
+| `height` | Number | | Image height in pixels. |
+
+**Note:** Latitude and Longitude values are identified by the EPSG:4326.
+All options except `dpi` are mandatory for the function.
+As an example for a DIN-A4 portrait map image with a given print `dpi = 300 dots per inch` yields: `width = 21 cm / 2.54 cm per inch * dpi ≈ 2480` and `height = 27.9 cm / 2.54 cm per inch * dpi ≈ 3295`.
 
 ## Map styles
 
