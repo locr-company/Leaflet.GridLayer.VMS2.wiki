@@ -120,7 +120,8 @@ let vms2Layer = L.gridLayer.vms2({
 **Note:** Latitude and Longitude values are identified by the EPSG:4326.
 
 All options except `dpi` are mandatory for the function.
-As an example for a DIN-A4 portrait map image with a given print `dpi = 300 dots per inch` yields: `width = 21 cm / 2.54 cm per inch * dpi ≈ 2480` and `height = 27.9 cm / 2.54 cm per inch * dpi ≈ 3295`.
+
+As an example for the correct parameters to create a printable DIN-A4 portrait map image with `dpi = 300 dots per inch` yields: `width = 21 cm / 2.54 cm per inch * dpi ≈ 2480` and `height = 27.9 cm / 2.54 cm per inch * dpi ≈ 3295`.
 
 ## Map styles
 
