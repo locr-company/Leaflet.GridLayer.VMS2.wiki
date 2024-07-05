@@ -1,7 +1,7 @@
 # Synopsis
-`Leaflet.Gridlayer.VMS2` is a [Leaflet GridLayer](https://leafletjs.com/reference.html#gridlayer) extension for the [Leaflet Javascript library for interactive maps](https://leafletjs.com/). `VMS2` is an abbreviation for _Vector Map Server 2_.
+`Leaflet.Gridlayer.VMS2` is a _LOCR VMS2_ [Leaflet GridLayer](https://leafletjs.com/reference.html#gridlayer) extension for the [Leaflet Javascript library for interactive maps](https://leafletjs.com/). _LOCR VMS2_ is an abbreviation for _LOCR VectorMapServer2_.
 
-It uses tiled vector data processed from [OpenStreetMap](https://www.openstreetmap.org/) and [Blue Marble Next Generation/SRTM, NASA](https://earthobservatory.nasa.gov/) to show and create print quality images of individually styled maps. Also custom GeoJSON data can be added to the map as well. Tiles and images will be rendered on the client machine so that there's almost no limit in map styling possibilities.
+The extension uses tiled vector data processed from [OpenStreetMap](https://www.openstreetmap.org/) and [Blue Marble Next Generation/SRTM, NASA](https://earthobservatory.nasa.gov/) to show and create print quality images of individually styled maps. Also [custom data](https://leafletjs.com/reference.html#custom-data) can be added to the map as well. Tiles and images will be rendered on the client machine so that there's almost no limit in map styling possibilities.
 
 Just take a look at the [examples](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#examples).
 
@@ -15,7 +15,7 @@ A first [simple example](https://maps.locr.com/vms2_wiki_examples/simple.html):
 
 ![simple](https://github.com/locr-company/Leaflet.GridLayer.VMS2/assets/174459247/04320912-bfa4-41b1-8659-7dcf98315cca)
 
-Here's the HTML source for the example above showing how to integrate the LOCR VMS2 extension. Please note that you have to replace `myAccessKey` with your valid LOCR VMS2 key. Please refer to the [documentation](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#documentation) on how to obtain the key.
+Here's the HTML source for the example above showing how to integrate the _LOCR VMS2_ extension. Please note that you have to replace `myAccessKey` with your valid _LOCR VMS2_ access key. Please refer to the [documentation](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#documentation) on how to obtain the key.
 
 ```
 <!DOCTYPE html>
@@ -72,29 +72,24 @@ Here's the HTML source for the example above showing how to integrate the LOCR V
 
 # Documentation
 
-## VMS2 Extension
+## Leaflet.GridLayer.VMS2
+
+### Import
 
 Besides the typical import of the Leaflet plugin add this line:
 ```js
 import 'https://vms2.locr.com/api/vms2/Leaflet.GridLayer.VMS2.js';
 ```
-After creating the Leaflet map object you have to create and add the VMS2 layer:
-```js
-let vms2Layer = L.gridLayer.vms2({
-    accessKey: 'myAccessKey' // <- Replace this with your valid LOCR VMS2 access key.
-}).addTo(map);
-```
-**Note:** The LOCR VMS2 access key can be obtained by [contacting the LOCR team](https://maps.locr.com/en/contact).
 
-### Layer creation
+### Map layer creation
 
 | Factory | Description |
 | :- | :- |
-| `L.gridLayer.vms2(<options>)` | Creates and returns a LOCR VMS2 map layer for the Leaflet map container. |
+| `L.gridLayer.vms2(<options>)` | Creates and returns a _LOCR VMS2_ map layer for the Leaflet map container. |
 
 | Option | Type | Default | Description |
 | :- | :- | :- | :- |
-| `accessKey` | String | `''` | The VMS2 tile data access key. [Contact the LOCR team](https://maps.locr.com/en/contact) to obtain it. |
+| `accessKey` | String | `''` | The _LOCR VMS2_ access key. [Contact the LOCR team](https://maps.locr.com/en/contact) to obtain it. |
 | `style` | String \| JSON | `'4201'` | A predefined LOCR [map style ID](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#locr-styles) or a [custom style](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#custom-styles) definition in the JSON format. |
 | `mapScale` | Number | `1` | Scaling factor for map display to simulate a bigger or smaller screen to retain the map area and visual style to fit in the Leaflet container. |
 | `objectsScale` | Number | `1` | Dynamic style modifier. Scaling factor to scale the width of lines and the sizes of text and icon elements. |
@@ -102,8 +97,22 @@ let vms2Layer = L.gridLayer.vms2({
 | `zoomRangeOffset` | Number | `0` | Dynamic style modifier. Negative values will lower the `zoom_range` parameter values for each layer style.  |
 | `allowedMapArea` | Boolean | `false` | Defines if a map will be created without having text and icons cropped by the border. Use `true` for creating printable maps. |
 
+After creating the Leaflet map object you have to create and add the VMS2 layer:
+```js
+let vms2Layer = L.gridLayer.vms2({
+    accessKey: 'myAccessKey' // <- Replace this with your valid LOCR VMS2 access key.
+}).addTo(map);
+```
 
+### Methods
 
+| Method | Returns | Description |
+| :- | :- | :- |
+| `getMapCanvas(<options>)` | Promise | Creates a map HTML5 canvas object based on the parameters provided by `options`. It returns a Promise which resolves by returning a map canvas. |
+
+| Option | Type | Default | Description |
+| :- | :- | :- | :- |
+| `dpi` | Number | `72` | Map image resolution. Typically `300` for print quality maps. |
 
 ## Map styles
 
@@ -111,7 +120,7 @@ let vms2Layer = L.gridLayer.vms2({
 
 ### Custom styles
 
-
+### Custom data
 
 
 # Examples
