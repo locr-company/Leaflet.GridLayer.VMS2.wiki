@@ -124,7 +124,7 @@ let vms2Layer = L.gridLayer.vms2({
 
 ## Simple
 
-A first [simple example](https://maps.locr.com/vms2_wiki_examples/simple.html):
+[simple.html](https://maps.locr.com/vms2_wiki_examples/simple.html):
 
 ![simple](https://github.com/locr-company/Leaflet.GridLayer.VMS2/assets/174459247/04320912-bfa4-41b1-8659-7dcf98315cca)
 
