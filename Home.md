@@ -14,8 +14,6 @@ Just take a look at the [examples](https://github.com/locr-company/Leaflet.GridL
 
 Here's the HTML source for a [simple example](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#simple) showing how to integrate the _LOCR VMS2_ extension. Please note that you have to replace `myAccessKey` with your valid _LOCR VMS2_ access key. Please refer to the [documentation](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#documentation) on how to obtain the key.
 
-Please have a look at the other [examples](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#examples) as well.
-
 ```
 <!DOCTYPE html>
 <html>
