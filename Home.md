@@ -154,6 +154,6 @@ Creating printable images without instantiating a Leaflet map container: [image.
 
 ## Map scaling
 
-Four instances of Leaflet containers showing the same map area retaining their style on different map scaling factors (100%, 75%, 50% and 33%): [scaling.html](https://maps.locr.com/vms2_wiki_examples/scaling.html).
+Four instances of Leaflet containers showing the same map area retaining their style, and, even more important, their details, on different map scaling factors (100%, 75%, 50% and 33%): [scaling.html](https://maps.locr.com/vms2_wiki_examples/scaling.html).
 
 ![scaling](https://github.com/locr-company/Leaflet.GridLayer.VMS2/assets/174459247/843fa1ff-149c-4c31-b31f-53e02802ad61)
