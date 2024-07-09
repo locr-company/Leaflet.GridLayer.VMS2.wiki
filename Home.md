@@ -7,8 +7,6 @@ The _LOCR VMS2_ focuses on flexibility, high resolution image generation and the
 
 Just take a look at the [examples](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#examples).
 
-# License
-
 # Prerequisites
 `Leaflet.Gridlayer.VMS2` requires a modern browser rendering engine ([WebKit, Blink, Gecko](https://en.wikipedia.org/wiki/Comparison_of_browser_engines)) to be fully functional for supporting all features. 
 
