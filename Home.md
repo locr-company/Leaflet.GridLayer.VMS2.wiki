@@ -150,11 +150,11 @@ A simple Leaflet integration for interactive maps: [simple.html](https://maps.lo
 
 Examples for a split map with some predefined LOCR map styles.
 
-"Classic" and "Atlas":
+"Classic" and "Atlas": [styles1.html](https://maps.locr.com/vms2_wiki_examples/styles1.html).
 
 ![styles1](https://github.com/locr-company/Leaflet.GridLayer.VMS2/assets/174459247/98aa76fe-504c-46a7-bbf6-1caaf3ddd807)
 
-"Vintage" and "Comic":
+"Vintage" and "Comic": [styles2.html](https://maps.locr.com/vms2_wiki_examples/styles2.html).
 
 ![styles2](https://github.com/locr-company/Leaflet.GridLayer.VMS2/assets/174459247/aba2785d-da14-4817-8b20-00d7c4208f31)
 
