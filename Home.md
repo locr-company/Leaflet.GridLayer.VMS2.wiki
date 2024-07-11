@@ -159,7 +159,7 @@ Examples for a split map with some predefined LOCR map styles.
 
 "Classic" and "Atlas": [styles1.html](https://maps.locr.com/vms2_wiki_examples/styles1.html).
 
-![styles1](https://github.com/locr-company/Leaflet.GridLayer.VMS2/assets/174459247/98aa76fe-504c-46a7-bbf6-1caaf3ddd807)
+![styles1](https://github.com/locr-company/Leaflet.GridLayer.VMS2/assets/174459247/1d8f4041-0f93-496b-92e0-9351440c2be6)
 
 "Vintage" and "Comic": [styles2.html](https://maps.locr.com/vms2_wiki_examples/styles2.html).
 
