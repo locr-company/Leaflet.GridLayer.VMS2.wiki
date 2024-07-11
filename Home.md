@@ -132,7 +132,7 @@ As an example for the correct `width` and `height` parameters to create a printa
 
 Several predefined LOCR map styles are available.
 
-Have a look at the styles example below for the visual appearances of the LOCR styles.
+Have a look at the [style example](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#styles) for the visual appearances demonstration of some LOCR styles.
 
 ### Custom styles
 
@@ -146,7 +146,7 @@ A simple Leaflet integration for interactive maps: [simple.html](https://maps.lo
 
 ![simple](https://github.com/locr-company/Leaflet.GridLayer.VMS2/assets/174459247/04320912-bfa4-41b1-8659-7dcf98315cca)
 
-## Styles 
+## Styles
 
 Examples for a split map with some predefined LOCR map styles.
 
