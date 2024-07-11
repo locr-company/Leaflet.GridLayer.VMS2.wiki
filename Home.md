@@ -130,6 +130,8 @@ As an example for the correct `width` and `height` parameters to create a printa
 
 ### LOCR styles
 
+Several predefined LOCR map styles are available
+
 ### Custom styles
 
 ## Custom data
@@ -142,7 +144,12 @@ A simple Leaflet integration for interactive maps: [simple.html](https://maps.lo
 
 ![simple](https://github.com/locr-company/Leaflet.GridLayer.VMS2/assets/174459247/04320912-bfa4-41b1-8659-7dcf98315cca)
 
-## Style selection
+## Styles 
+
+![styles1](https://github.com/locr-company/Leaflet.GridLayer.VMS2/assets/174459247/98aa76fe-504c-46a7-bbf6-1caaf3ddd807)
+
+![styles2](https://github.com/locr-company/Leaflet.GridLayer.VMS2/assets/174459247/aba2785d-da14-4817-8b20-00d7c4208f31)
+
 
 ## Map image creation
 
