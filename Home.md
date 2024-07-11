@@ -132,7 +132,14 @@ As an example for the correct `width` and `height` parameters to create a printa
 
 Several predefined LOCR map styles are available.
 
-Have a look at the [style example](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#styles) for the visual appearances demonstration of some LOCR styles.
+| Style ID | Name | Description |
+| :- | :- | :- |
+| `4203` | "Classic" | Classic map style with a clean design. |
+| `4531` | "Atlas" | Popular design styled for printed book of maps. |
+| `4511` | "Vintage" | Vintage map style. |
+| `4571` | "Comic" | Comic like design. |
+
+Have a look at the [style example](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#styles) for the visual appearances demonstration.
 
 ### Custom styles
 
