@@ -136,7 +136,7 @@ Have a look at the [locr style examples](https://github.com/locr-company/Leaflet
 
 Custom styles can be integrated as well if there's a special need for displaying OSM data layers. Styles are being defined in the JSON format.
 
-Here's a very simple map style displaying the land and water bodies in a plain color (see [custom style examples](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#custom-style-examples)).
+Here's a very simple map style displaying the land and water bodies in a plain color (see the plain colored land and water style example in the [custom style examples](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#custom-style-examples)).
 
 ```json
 {
@@ -218,7 +218,7 @@ Examples for a split map with predefined LOCR map styles.
 
 ### Custom style examples
 
-Custom land and water style: [custom.html](https://maps.locr.com/vms2_wiki_examples/custom.html).
+Plain colored land and water style: [custom.html](https://maps.locr.com/vms2_wiki_examples/custom.html).
 
 ![custom](https://github.com/user-attachments/assets/c9595a58-6565-4b31-b1a2-f4542819464e)
 
