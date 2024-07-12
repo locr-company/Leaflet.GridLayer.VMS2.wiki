@@ -143,6 +143,64 @@ Have a look at the [style example](https://github.com/locr-company/Leaflet.GridL
 
 ### Custom styles
 
+Custom styles can be integrated as well if there's a special need for displaying OSM data layers. Styles are being defined in the JSON format.
+
+Here's a very simple map style displaying the land bodies ([land style example](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#land-style)).
+
+```json
+{
+    "BackgroundColor": [
+        130,
+        168,
+        205
+    ],
+    "BackgroundAlpha": 1,
+    "Order": [
+        "land",
+        "naturalWater"
+    ],
+    "Layers": {
+        "land": {
+            "LayoutLayers": [
+                "land"
+            ],
+            "ZoomRange": [
+                0,
+                100
+            ],
+            "Style": {
+                "FillColor": [
+                    235,
+                    233,
+                    228
+                ]
+            }
+        },
+        "naturalWater": {
+            "LayoutLayers": {
+                "Polygons": {
+                    "natural": [
+                        "water"
+                    ]
+                }
+            },
+            "ZoomRange": [
+                0,
+                100
+            ],
+            "Style": {
+                "FillColor": [
+                    130,
+                    168,
+                    205
+                ]
+            },
+            "CompositeOperation": "destination-out"
+        }
+    }
+}    
+```
+
 ## Custom data
 
 # Examples
@@ -155,7 +213,9 @@ A simple Leaflet integration for interactive maps: [simple.html](https://maps.lo
 
 ## Styles
 
-Examples for a split map with some predefined LOCR map styles.
+### LOCR style IDs
+
+Examples for a split map with predefined LOCR map styles.
 
 "Classic" and "Atlas": [styles1.html](https://maps.locr.com/vms2_wiki_examples/styles1.html).
 
@@ -164,6 +224,10 @@ Examples for a split map with some predefined LOCR map styles.
 "Vintage" and "Comic": [styles2.html](https://maps.locr.com/vms2_wiki_examples/styles2.html).
 
 ![styles2](https://github.com/locr-company/Leaflet.GridLayer.VMS2/assets/174459247/aba2785d-da14-4817-8b20-00d7c4208f31)
+
+### Custom
+
+Land style: [land.html](https://maps.locr.com/vms2_wiki_examples/land.html).
 
 ## Map image creation
 
