@@ -130,7 +130,7 @@ Several predefined LOCR map styles are available.
 | `4511` | "Vintage" | Vintage map style. |
 | `4571` | "Comic" | Comic like design. |
 
-Have a look at the [style example](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#locr-styles-example) for the visual appearances demonstration.
+Have a look at the [locr style examples](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#locr-style-examples) for the visual appearances demonstration.
 
 ### Custom styles
 
