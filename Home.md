@@ -218,7 +218,9 @@ Examples for a split map with predefined LOCR map styles.
 
 ### Custom style examples
 
-Custom simple land and water style: [custom.html](https://maps.locr.com/vms2_wiki_examples/custom.html).
+Custom land and water style: [custom.html](https://maps.locr.com/vms2_wiki_examples/custom.html).
+
+![custom](https://github.com/user-attachments/assets/c9595a58-6565-4b31-b1a2-f4542819464e)
 
 ## Map image creation example
 
