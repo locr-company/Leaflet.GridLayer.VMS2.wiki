@@ -3,7 +3,7 @@
 
 # Quickstart
 
-Here's a HTML source for a [simple example](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#simple) showing how to integrate the _LOCR VMS2_ extension. Please note that you have to replace `myAccessKey` with your valid _LOCR VMS2_ access key. Please refer to the [documentation](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#documentation) on how to obtain the key.
+Here's a HTML source for a [simple example](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#simple-example) showing how to integrate the _LOCR VMS2_ extension. Please note that you have to replace `myAccessKey` with your valid _LOCR VMS2_ access key. Please refer to the [documentation](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#documentation) on how to obtain the key.
 
 ```html
 <!DOCTYPE html>
@@ -84,7 +84,7 @@ import 'https://vms2.locr.com/api/vms2/Leaflet.GridLayer.VMS2.js';
 | `detailOffset` | Number | `0` | Dynamic style modifier. Offset to be added to each layer style detail setting. |
 | `zoomRangeOffset` | Number | `0` | Dynamic style modifier. Negative values will lower the `zoom_range` parameter values for each layer style.  |
 | `allowedMapArea` | Boolean | `false` | Defines if a map will be created without having text and icons cropped by the border. Use `true` for creating printable maps. |
-| `zoomPowerBase` | Number | `2` | Base value for [zoom level](https://leafletjs.com/examples/zoom-levels/) calculation. Changing this requires to define a different [CRS](https://leafletjs.com/reference.html#crs) as well. |
+| `zoomPowerBase` | Number | `2` | Base value for [zoom level](https://leafletjs.com/examples/zoom-levels-example/) calculation. Changing this requires to define a different [CRS](https://leafletjs.com/reference.html#crs) as well. |
 
 After creating the Leaflet map object you have to create and add the _LOCR VMS2_ map layer object:
 ```js
@@ -130,13 +130,13 @@ Several predefined LOCR map styles are available.
 | `4511` | "Vintage" | Vintage map style. |
 | `4571` | "Comic" | Comic like design. |
 
-Have a look at the [style example](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#styles) for the visual appearances demonstration.
+Have a look at the [style example](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#locr-styles-example) for the visual appearances demonstration.
 
 ### Custom styles
 
 Custom styles can be integrated as well if there's a special need for displaying OSM data layers. Styles are being defined in the JSON format.
 
-Here's a very simple map style displaying the land bodies ([land style example](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#land-style)).
+Here's a very simple map style displaying the land and water bodies in a plain color (see [custom style examples](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#custom-style-examples)).
 
 ```json
 {
@@ -196,15 +196,15 @@ Here's a very simple map style displaying the land bodies ([land style example](
 
 # Examples
 
-## Simple
+## Simple example
 
 A simple Leaflet integration for interactive maps: [simple.html](https://maps.locr.com/vms2_wiki_examples/simple.html).
 
 ![simple](https://github.com/locr-company/Leaflet.GridLayer.VMS2/assets/174459247/04320912-bfa4-41b1-8659-7dcf98315cca)
 
-## Styles
+## Styling examples
 
-### LOCR style IDs
+### LOCR style examples
 
 Examples for a split map with predefined LOCR map styles.
 
@@ -216,17 +216,17 @@ Examples for a split map with predefined LOCR map styles.
 
 ![styles2](https://github.com/locr-company/Leaflet.GridLayer.VMS2/assets/174459247/aba2785d-da14-4817-8b20-00d7c4208f31)
 
-### Custom
+### Custom style examples
 
 Land style: [land.html](https://maps.locr.com/vms2_wiki_examples/land.html).
 
-## Map image creation
+## Map image creation example
 
 Creating printable images without instantiating a Leaflet map container: [image.html](https://maps.locr.com/vms2_wiki_examples/image.html).
 
 ![image](https://github.com/locr-company/Leaflet.GridLayer.VMS2/assets/174459247/e922bef5-f7e7-49ad-ac10-1f3933df8748)
 
-## Map scaling
+## Map scaling example
 
 Four instances of Leaflet containers showing the same map area retaining their style, and, even more important, their details, on different map scaling factors (100%, 75%, 50% and 33%): [scaling.html](https://maps.locr.com/vms2_wiki_examples/scaling.html).
 
