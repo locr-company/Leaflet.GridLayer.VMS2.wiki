@@ -3,7 +3,7 @@
 
 # Quickstart
 
-Here's a HTML source for a [simple example](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#simple-example) showing how to integrate the _LOCR VMS2_ extension. Please note that you have to replace `myAccessKey` with your valid _LOCR VMS2_ access key. Please refer to the [documentation](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#documentation) on how to obtain the key.
+Here's a HTML source for a [simple example](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#simple-example) showing how to integrate the _locr VMS2_ extension. Please note that you have to replace `myAccessKey` with your valid _locr VMS2_ access key. Please refer to the [documentation](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#documentation) on how to obtain the key.
 
 ```html
 <!DOCTYPE html>
@@ -44,8 +44,8 @@ Here's a HTML source for a [simple example](https://github.com/locr-company/Leaf
         map.attributionControl.setPrefix('');
 
         let vms2Layer = L.gridLayer.vms2({
-            attribution: '&copy; <a href="https://maps.locr.com">LOCR</a>/<a href="https://osm.org/copyright">OpenStreetMap</a>/<a href="https://leafletjs.com/">Leaflet</a>',
-            accessKey: 'myAccessKey', // <- Replace this with your valid LOCR VMS2 access key.
+            attribution: '&copy; <a href="https://maps.locr.com">locr</a>/<a href="https://osm.org/copyright">OpenStreetMap</a>/<a href="https://leafletjs.com/">Leaflet</a>',
+            accessKey: 'myAccessKey', // <- Replace this with your valid locr VMS2 access key.
             style: '4502'
         }).addTo(map);
     </script>
@@ -73,12 +73,12 @@ import 'https://vms2.locr.com/api/vms2/Leaflet.GridLayer.VMS2.js';
 
 | Factory | Description |
 | :- | :- |
-| `L.gridLayer.vms2(<options>)` | Creates and returns a _LOCR VMS2_ map layer object for the Leaflet map container. |
+| `L.gridLayer.vms2(<options>)` | Creates and returns a _locr VMS2_ map layer object for the Leaflet map container. |
 
 | Option | Type | Default | Description |
 | :- | :- | :- | :- |
-| `accessKey` | String | `''` | The _LOCR VMS2_ access key. [Contact the LOCR team](https://maps.locr.com/en/contact) to obtain it. |
-| `style` | String \| JSON | `'4201'` | A predefined LOCR [map style ID](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#locr-styles) or a [custom style](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#custom-styles) definition in the JSON format. |
+| `accessKey` | String | `''` | The _locr VMS2_ access key. [Contact the locr team](https://maps.locr.com/en/contact) to obtain it. |
+| `style` | String \| JSON | `'4201'` | A predefined locr [map style ID](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#locr-styles) or a [custom style](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#custom-styles) definition in the JSON format. |
 | `mapScale` | Number | `1` | Scaling factor for map display to simulate a bigger or smaller screen to retain the map area and visual style to fit in the Leaflet container. |
 | `objectsScale` | Number | `1` | Dynamic style modifier. Scaling factor to scale the width of lines and the sizes of text and icon elements. |
 | `detailOffset` | Number | `0` | Dynamic style modifier. Offset to be added to each layer style detail setting. |
@@ -86,10 +86,10 @@ import 'https://vms2.locr.com/api/vms2/Leaflet.GridLayer.VMS2.js';
 | `allowedMapArea` | Boolean | `false` | Defines if a map will be created without having text and icons cropped by the border. Use `true` for creating printable maps. |
 | `zoomPowerBase` | Number | `2` | Base value for [zoom level](https://leafletjs.com/examples/zoom-levels-example/) calculation. Changing this requires to define a different [CRS](https://leafletjs.com/reference.html#crs) as well. |
 
-After creating the Leaflet map object you have to create and add the _LOCR VMS2_ map layer object:
+After creating the Leaflet map object you have to create and add the _locr VMS2_ map layer object:
 ```js
 let vms2Layer = L.gridLayer.vms2({
-    accessKey: 'myAccessKey' // <- Replace this with your valid LOCR VMS2 access key.
+    accessKey: 'myAccessKey' // <- Replace this with your valid locr VMS2 access key.
 }).addTo(map);
 ```
 
@@ -119,9 +119,9 @@ As an example for the correct `width` and `height` parameters to create a printa
 
 ## Map styles
 
-### LOCR styles
+### locr styles
 
-Several predefined LOCR map styles are available.
+Several predefined locr map styles are available.
 
 | Style ID | Name | Description |
 | :- | :- | :- |
@@ -204,9 +204,9 @@ A simple Leaflet integration for interactive maps: [simple.html](https://maps.lo
 
 ## Styling examples
 
-### LOCR style examples
+### locr style examples
 
-Examples for a split map with predefined LOCR map styles.
+Examples for a split map with predefined locr map styles.
 
 "Classic" and "Atlas": [styles1.html](https://maps.locr.com/vms2_wiki_examples/styles1.html).
 
