@@ -34,7 +34,7 @@ Here's a HTML source for a [simple example](https://github.com/locr-company/Leaf
 
     <script type='module'>
         import 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';
-        import 'https://vms2.locr.com/api/vms2/Leaflet.GridLayer.VMS2.js';
+        import 'https://unpkg.com/@locr-company/leaflet-gridlayer-vms2@1.0.0/src/Leaflet.GridLayer.VMS2.js';
 
         let map = L.map('map', {
             minZoom: 0,
@@ -66,7 +66,7 @@ Here's a HTML source for a [simple example](https://github.com/locr-company/Leaf
 
 Besides the typical import of the Leaflet plugin add this line:
 ```js
-import 'https://vms2.locr.com/api/vms2/Leaflet.GridLayer.VMS2.js';
+import 'https://unpkg.com/@locr-company/leaflet-gridlayer-vms2@1.0.0/src/Leaflet.GridLayer.VMS2.js';
 ```
 
 ### Map layer creation
