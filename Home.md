@@ -68,6 +68,14 @@ Besides the typical import of the Leaflet plugin add this line:
 ```js
 import 'https://unpkg.com/@locr-company/leaflet-gridlayer-vms2@1.0.0/src/Leaflet.GridLayer.VMS2.js';
 ```
+or alternatively
+```js
+import 'https://cdn.jsdelivr.net/npm/@locr-company/leaflet-gridlayer-vms2@1.0.0/src/Leaflet.GridLayer.VMS2.js';
+```
+or
+```js
+import 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2@1.0.0/src/Leaflet.GridLayer.VMS2.js';
+```
 
 ### Map layer creation
 
