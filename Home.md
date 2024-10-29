@@ -93,6 +93,8 @@ import 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2@1.0.0/sr
 | `zoomRangeOffset` | Number | `0` | Dynamic style modifier. Negative values will lower the `zoom_range` parameter values for each layer style.  |
 | `allowedMapArea` | Boolean | `false` | Defines if a map will be created without having text and icons cropped by the border. Use `true` for creating printable maps. |
 | `zoomPowerBase` | Number | `2` | Base value for [zoom level](https://leafletjs.com/examples/zoom-levels/) calculation. Changing this requires to define a different [CRS](https://leafletjs.com/reference.html#crs) as well. |
+| `printFormat` | PrintFormat | | Format definition of the map print size. |
+| `mapOverlay` | mapOverlay | |  |
 
 After creating the Leaflet map object you have to create and add the _locr VMS2_ map layer object:
 ```js
