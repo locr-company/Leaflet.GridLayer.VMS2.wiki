@@ -3,7 +3,7 @@
 
 # Quickstart
 
-Here's a HTML source for a [simple example](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#simple-example) showing how to integrate the _locr VMS2_ extension. Please note that you have to replace `myAccessKey` with your valid _locr VMS2_ access key. Please refer to the [documentation](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#documentation) on how to obtain the key.
+Here's a HTML source for a [simple example](#simple-example) showing how to integrate the _locr VMS2_ extension. Please note that you have to replace `myAccessKey` with your valid _locr VMS2_ access key. Please refer to the [documentation](#documentation) on how to obtain the key.
 
 ```html
 <!DOCTYPE html>
@@ -86,15 +86,15 @@ import 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2@1.0.0/sr
 | Option | Type | Default | Description |
 | :- | :- | :- | :- |
 | `accessKey` | String | `''` | The _locr VMS2_ access key. [Contact the locr team](https://maps.locr.com/en/contact) to obtain it. |
-| `style` | String \| JSON | `'4201'` | A predefined locr [map style ID](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#locr-styles) or a [custom style](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#custom-styles) definition in the JSON format. |
+| `style` | String \| JSON | `'4201'` | A predefined locr [map style ID](#locr-styles) or a [custom style](#custom-styles) definition in the JSON format. |
 | `mapScale` | Number | `1` | Scaling factor for map display to simulate a bigger or smaller screen to retain the map area and visual style to fit in the Leaflet container. |
 | `objectsScale` | Number | `1` | Dynamic style modifier. Scaling factor to scale the width of lines and the sizes of text and icon elements. |
 | `detailOffset` | Number | `0` | Dynamic style modifier. Offset to be added to each layer style detail setting. |
 | `zoomRangeOffset` | Number | `0` | Dynamic style modifier. Negative values will lower the `zoom_range` parameter values for each layer style.  |
 | `allowedMapArea` | Boolean | `false` | Defines if a map will be created without having text and icons cropped by the border. Use `true` for creating printable maps. |
 | `zoomPowerBase` | Number | `2` | Base value for [zoom level](https://leafletjs.com/examples/zoom-levels/) calculation. Changing this requires to define a different [CRS](https://leafletjs.com/reference.html#crs) as well. |
-| `printFormat` | PrintFormat | | Format definition of the map print size. |
-| `mapOverlay` | mapOverlay | |  |
+| `printFormat` | [PrintFormat](#printformat) | | Print format definition. |
+| `mapOverlay` | [MapOverlay](#mapoverlay) | | Map overlay. |
 
 After creating the Leaflet map object you have to create and add the _locr VMS2_ map layer object:
 ```js
@@ -111,7 +111,7 @@ let vms2Layer = L.gridLayer.vms2({
 
 | Option | Type | Default | Description |
 | :- | :- | :- | :- |
-| `dpi` | Number | `72` | Map image resolution. Typically `300` for print quality maps. |
+| `dpi` | Number | `300` | Map image resolution. Typically `300` for print quality maps. |
 | `latitudeMin` | Number | | Minimum Latitude of the map bounding box. |
 | `longitudeMin` | Number | | Minimum Longitude of the map bounding box. |
 | `latitudeMax` | Number | | Maximum Latitude of the map bounding box. |
@@ -125,7 +125,60 @@ As an example for the correct `width` and `height` parameters to create a printa
 
 **Note:** Latitude and Longitude values are identified by the EPSG:4326.
 
-**Note:** The bounding box area is always visible inside the rectangle defined by `width` and `height`. 
+**Note:** The bounding box area is always within the rectangle defined by `width` and `height`. 
+
+
+
+### PrintFormat
+
+The `PrintFormat` object describes a print format to be used for the map display. The map display within the Leaflet container will be scaled in respect to the print format when this object is added to the map layer creation options.
+
+#### Constructor
+
+```js
+const printFormat = new PrintFormat({ <options> })
+```
+
+| Option | Type | Default | Description |
+| :- | :- | :- | :- |
+| `width` | Number | | The width of the print map in `unitType` units. |
+| `height` | Number | | The height of the print map in `unitType` units. |
+| `unitType` | String | `'px'` | Unit type of typographic measurement defined by `width` and `height`. Allowed unit types are `'px', 'in', 'cm', 'mm', 'pt', 'pc'`. |
+
+#### Methods
+
+| Method | Returns | Description |
+| :- | :- | :- |
+| `getSize()` | `{ width, height, dpi }` | Returns the print size in `px` units including the `dpi` resolution. |
+
+
+
+### MapOverlay
+
+The `MapOverlay` object can be used for adding overlay layers like text, images and graphic objects atop of the map.
+
+#### Constructor
+
+```js
+const MapOverlay = new MapOverlay({ <options> })
+```
+
+| Option | Type | Default | Description |
+| :- | :- | :- | :- |
+| `width` | Number | | The width of the overlay in pixels. |
+| `height` | Number | | The height of the overlay in pixels. |
+
+#### Methods
+
+| Method | Returns | Description |
+| :- | :- | :- |
+| `add(<MapOverlayLayer> mapOverlayLayer)` | | |
+
+
+
+
+
+
 
 ## Map styles
 
@@ -140,13 +193,13 @@ Several predefined locr map styles are available.
 | `4511` | "Vintage" | Vintage map style. |
 | `4571` | "Comic" | Comic like design. |
 
-Have a look at the [locr style examples](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#locr-style-examples) for the visual appearances demonstration.
+Have a look at the [locr style examples](#locr-style-examples) for the visual appearances demonstration.
 
 ### Custom styles
 
 Custom styles can be integrated as well if there's a special need for displaying OSM data layers. Styles are being defined in the JSON format.
 
-Here's a very simple map style displaying the land and water bodies in a plain colors (see the "plain colored land and water style" in the [custom style examples](https://github.com/locr-company/Leaflet.GridLayer.VMS2/wiki#custom-style-examples)).
+Here's a very simple map style displaying the land and water bodies in a plain colors (see the "plain colored land and water style" in the [custom style examples](#custom-style-examples)).
 
 ```json
 {
