@@ -105,3 +105,7 @@ vms2Layer.setMapOverlay(mapOverlay);
 
 vms2Layer.addTo(map);
 ----
+
+== Example output
+
+image::https://github.com/user-attachments/assets/ceed6dcc-c449-4eed-bd95-ad4b0264c942[MapOverlay example output]
