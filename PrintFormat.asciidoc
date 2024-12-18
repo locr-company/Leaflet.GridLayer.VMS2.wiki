@@ -46,3 +46,21 @@ const dinA4CM = new PrintFormat({width: 21, height: 29.7, unitType: 'cm'});
 |2 * 3604 / 2480
 |?
 |===
+
+== Applying the PrintFormat to a locrMAP
+
+[source,js]
+----
+import PrintFormat from 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2/src/PrintFormat.js';
+
+const map = L.map('map').setView([52.27644, 10.53452], 15);
+const vms2Layer = L.gridLayer.vms2({
+    accessKey: '12345678-abcd-ef12-3456-7890abcdef12',
+    style: '4203'
+});
+
+const dinA4CM = new PrintFormat({width: 21, height: 29.7, unitType: 'cm'});
+vms2Layer.setPrintFormat(dinA4CM);
+
+vms2Layer.addTo(map);
+----
