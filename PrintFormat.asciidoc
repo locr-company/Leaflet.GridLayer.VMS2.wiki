@@ -1,3 +1,5 @@
+![print_format_sample](https://github.com/user-attachments/assets/4f77e7c1-caf9-478e-bb77-83a0a1f40173)
+
 = PrintFormat
 
 The PrintFormat class is needed to display a locrMAP exactly, as it is been printed in the given size.
@@ -64,3 +66,7 @@ vms2Layer.setPrintFormat(dinA4CM);
 
 vms2Layer.addTo(map);
 ----
+
+== Example output
+
+image::https://github.com/user-attachments/assets/4f77e7c1-caf9-478e-bb77-83a0a1f40173[PrintFormat example output]
