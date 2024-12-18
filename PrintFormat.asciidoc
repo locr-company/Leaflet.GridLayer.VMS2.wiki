@@ -1,0 +1,11 @@
+= PrintFormat
+
+The PrintFormat class is needed to display a locrMAP exactly, as it is been printed in the given size.
+
+[source,js]
+----
+import PrintFormat from 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2/src/PrintFormat.js';
+
+const dinA4PX = new PrintFormat({width: 2480, height: 3508});
+const dinA4CM = new PrintFormat({width: 21,   height: 29.7, unitType: 'cm'});
+----
