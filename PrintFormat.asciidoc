@@ -7,5 +7,42 @@ The PrintFormat class is needed to display a locrMAP exactly, as it is been prin
 import PrintFormat from 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2/src/PrintFormat.js';
 
 const dinA4PX = new PrintFormat({width: 2480, height: 3508});
-const dinA4CM = new PrintFormat({width: 21,   height: 29.7, unitType: 'cm'});
+const dinA4CM = new PrintFormat({width: 21, height: 29.7, unitType: 'cm'});
 ----
+
+== Parameter object structure
+
+[cols="1,1,1,1,4", options="header"]
+|===
+|Parameter | Type| Required? | Default |Description
+
+|width
+|number
+|yes
+|
+|The width of the output. Depending on `unitType` this might be in pixels or another unit.
+
+|height
+|number
+|yes
+|
+|The height of the output. Consider the same unit logic as for `width`.
+
+|dpi
+|number
+|no
+|300
+|The resolution of the output in dots per inch. This is used to calculate the size of the output in pixels.
+
+|unitType
+|`px`, `cm`, `mm`, `in`, `pt`, `pc`
+|no
+|`px`
+|Specifies the unit of measurement (`px`, `cm`, etc.) for `width` and `height`.
+
+|printScale
+|number
+|no
+|2 * 3604 / 2480
+|?
+|===
