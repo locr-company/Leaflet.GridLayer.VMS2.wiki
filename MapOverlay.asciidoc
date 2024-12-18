@@ -35,8 +35,8 @@ constructor(mapData)
 
 [source,js]
 ----
-import MapOverlay from 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2/src/MapOverlay.js';
-import PrintFormat from 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2/src/PrintFormat.js';
+import MapOverlay from 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2@main/src/MapOverlay.js';
+import PrintFormat from 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2@main/src/PrintFormat.js';
 
 const dinA4CM = new PrintFormat({width: 21, height: 29.7, unitType: 'cm'});
 const mapOverlay = new MapOverlay(dinA4CM.getSize());
@@ -56,8 +56,8 @@ add(layer)
 
 [source,js]
 ----
-import MapOverlay, { SvgLayer } from 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2/src/MapOverlay.js';
-import PrintFormat from 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2/src/PrintFormat.js';
+import MapOverlay, { SvgLayer } from 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2@main/src/MapOverlay.js';
+import PrintFormat from 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2@main/src/PrintFormat.js';
 
 const dinA4CM = new PrintFormat({width: 21, height: 29.7, unitType: 'cm'});
 const mapOverlay = new MapOverlay(dinA4CM.getSize());
@@ -78,8 +78,8 @@ mapOverlay.add(svgLayer);
 [source,js]
 ----
 import 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2/src/Leaflet.GridLayer.VMS2.js';
-import MapOverlay, { SvgLayer } from 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2/src/MapOverlay.js';
-import PrintFormat from 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2/src/PrintFormat.js';
+import MapOverlay, { SvgLayer } from 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2@main/src/MapOverlay.js';
+import PrintFormat from 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2@main/src/PrintFormat.js';
 
 const map = L.map('map').setView([52.27644, 10.53452], 15);
 const vms2Layer = L.gridLayer.vms2({
