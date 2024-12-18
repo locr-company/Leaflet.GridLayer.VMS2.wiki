@@ -1,18 +1,18 @@
-![print_format_sample](https://github.com/user-attachments/assets/4f77e7c1-caf9-478e-bb77-83a0a1f40173)
-
 = PrintFormat
 
 The PrintFormat class is needed to display a locrMAP exactly, as it is been printed in the given size.
 
+== constructor
+
 [source,js]
 ----
-import PrintFormat from 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2/src/PrintFormat.js';
-
-const dinA4PX = new PrintFormat({width: 2480, height: 3508});
-const dinA4CM = new PrintFormat({width: 21, height: 29.7, unitType: 'cm'});
+/**
+ * @param {{width: number, height: number, dpi?: number, printScale?: number, unitType?: 'px'|'cm'|'mm'|'in'|'pt'|'pc'}} printSizeInfo
+ */
+constructor(printSizeInfo)
 ----
 
-== Parameter object structure
+=== printSizeInfo object structure
 
 [cols="1,1,1,1,4", options="header"]
 |===
@@ -46,6 +46,49 @@ const dinA4CM = new PrintFormat({width: 21, height: 29.7, unitType: 'cm'});
 |number
 |no
 |2 * 3604 / 2480
+|?
+|===
+
+=== Example
+
+[source,js]
+----
+import PrintFormat from 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2/src/PrintFormat.js';
+
+const dinA4PX = new PrintFormat({width: 2480, height: 3508});
+const dinA4CM = new PrintFormat({width: 21, height: 29.7, unitType: 'cm'});
+----
+
+== getSize
+
+[source,js]
+----
+/**
+ * @returns {{width: number, height: number, dpi: number, printScale: number}}
+ */
+getSize()
+----
+
+=== Return value structure
+
+[cols="1,1,3", options="header"]
+|===
+|Parameter | Type |Description
+
+|width
+|number
+|The width of the output in pixels.
+
+|height
+|number
+|The height of the output in pixels.
+
+|dpi
+|number
+|The resolution of the output in dots per inch.
+
+|printScale
+|number
 |?
 |===
 

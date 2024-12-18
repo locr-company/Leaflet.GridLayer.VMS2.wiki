@@ -1,0 +1,107 @@
+= MapOverlay
+
+The MapOverlay class is needed to display an overlay on a locrMAP.
+
+== constructor
+
+[source,js]
+----
+/**
+ * @param {{width: number, height: number}} mapData
+ */
+constructor(mapData)
+----
+
+=== mapData object structure
+
+[cols="1,1,1,1,4", options="header"]
+|===
+|Parameter | Type| Required? | Default |Description
+
+|width
+|number
+|yes
+|
+|The width of the map in pixels.
+
+|height
+|number
+|yes
+|
+|The height of the map in pixels.
+|===
+
+=== Example
+
+[source,js]
+----
+import MapOverlay from 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2/src/MapOverlay.js';
+import PrintFormat from 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2/src/PrintFormat.js';
+
+const dinA4CM = new PrintFormat({width: 21, height: 29.7, unitType: 'cm'});
+const mapOverlay = new MapOverlay(dinA4CM.getSize());
+----
+
+== add
+
+[source,js]
+----
+/**
+ * @param {SvgLayer} layer
+ */
+add(layer)
+----
+
+=== Example
+
+[source,js]
+----
+import MapOverlay, { SvgLayer } from 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2/src/MapOverlay.js';
+import PrintFormat from 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2/src/PrintFormat.js';
+
+const dinA4CM = new PrintFormat({width: 21, height: 29.7, unitType: 'cm'});
+const mapOverlay = new MapOverlay(dinA4CM.getSize());
+const svgLayer = new SvgLayer(`<g>
+    <defs>
+        <mask id="circle-mask">
+            <rect width="100%" height="100%" fill="white"/>
+            <circle cx="50%" cy="50%" r="30%" fill="black"/>
+        </mask>
+    </defs>
+    <rect width="100%" height="100%" fill="white" mask="url(#circle-mask)"/>
+</g>`);
+mapOverlay.add(svgLayer);
+----
+
+== Applying the MapOverlay to a locrMAP
+
+[source,js]
+----
+import 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2/src/Leaflet.GridLayer.VMS2.js';
+import MapOverlay, { SvgLayer } from 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2/src/MapOverlay.js';
+import PrintFormat from 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2/src/PrintFormat.js';
+
+const map = L.map('map').setView([52.27644, 10.53452], 15);
+const vms2Layer = L.gridLayer.vms2({
+    accessKey: '12345678-abcd-ef12-3456-7890abcdef12',
+    style: '4203'
+});
+
+const dinA4CM = new PrintFormat({width: 21, height: 29.7, unitType: 'cm'});
+const mapOverlay = new MapOverlay(dinA4CM.getSize());
+const svgLayer = new SvgLayer(`<g>
+    <defs>
+        <mask id="circle-mask">
+            <rect width="100%" height="100%" fill="white"/>
+            <circle cx="50%" cy="50%" r="30%" fill="black"/>
+        </mask>
+    </defs>
+    <rect width="100%" height="100%" fill="white" mask="url(#circle-mask)"/>
+</g>`);
+mapOverlay.add(svgLayer);
+
+vms2Layer.setPrintFormat(dinA4CM);
+vms2Layer.setMapOverlay(mapOverlay);
+
+vms2Layer.addTo(map);
+----
