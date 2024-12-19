@@ -13,6 +13,7 @@ export default class MapOverlay {
     get width(): number;
     get height(): number;
     add(layer: SvgLayer): void;
+    addOrReplace(layer: SvgLayer): void;
 }
 ----
 
@@ -60,7 +61,22 @@ const svgLayer = new SvgLayer(`<g>
     </defs>
     <rect width="100%" height="100%" fill="white" mask="url(#circle-mask)"/>
 </g>`);
+const textSvgLayer = new TextSvgLayer({
+    id: 'my-text',
+    text: 'Hello World!',
+    x: '50%',
+    y: '85%'
+});
 mapOverlay.add(svgLayer);
+mapOverlay.add(textSvgLayer);
+
+const newTextSvgLayer = new TextSvgLayer({
+    id: 'my-text',
+    text: 'How are you?',
+    x: '50%',
+    y: '85%'
+});
+mapOverlay.addOrReplace(newTextSvgLayer); // this will replace the existing textSvgLayer with the same id.
 
 vms2Layer.setPrintFormat(dinA4CM);
 vms2Layer.setMapOverlay(mapOverlay);
