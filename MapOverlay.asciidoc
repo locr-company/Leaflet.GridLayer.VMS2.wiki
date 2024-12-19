@@ -123,25 +123,25 @@ export class TextSvgLayer extends SvgLayer {
 
 [cols="1,1,1,1,4", options="header"]
 |===
-|Parameter | Type| Required? | Default |Description
+|Parameter | Type| Required? | Example |Description
 
 |text
 |string
 |yes
-|
+|'Hello World!'
 |The text to display.
 
 |x
 |string or number
 |yes
-|
-|The x-coordinate of the text. This can be a percentage string or a number.
+|100, '50%', '5cm', '10in'
+|The x-coordinate of the text. This can be a number or a string with a percentage or unit.
 
 |y
 |string or number
 |yes
-|
-|The y-coordinate of the text. This can be a percentage string or a number.
+|200, '50%', '5cm', '10in'
+|The y-coordinate of the text. This can be a number or a string with a percentage or unit.
 
 |[key]
 |any
