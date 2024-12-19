@@ -68,10 +68,6 @@ vms2Layer.setMapOverlay(mapOverlay);
 vms2Layer.addTo(map);
 ----
 
-== Example output
-
-image::https://github.com/user-attachments/assets/ceed6dcc-c449-4eed-bd95-ad4b0264c942[MapOverlay example output]
-
 = SvgLayer
 
 A basic SvgLayer where you can add raw SVG code.
@@ -105,6 +101,10 @@ const svgLayer = new SvgLayer(rawSvg);
 
 console.log(svgLayer.getSvgSource()); // prints the rawSvg string.
 ----
+
+== Example output
+
+image::https://github.com/user-attachments/assets/ceed6dcc-c449-4eed-bd95-ad4b0264c942[MapOverlay example output]
 
 = TextSvgLayer
 
@@ -170,3 +170,7 @@ const textSvgLayer = new TextSvgLayer({
 ----
 
 For all available attributes, see link:https://developer.mozilla.org/en-US/docs/Web/SVG/Element/text#Attributes[window=_blank] or link:https://www.w3.org/TR/SVG/text.html#TextProperties[window=_blank]
+
+== Example output
+
+image::https://github.com/user-attachments/assets/a8030630-61be-4acc-b5b0-61cf9890fea3[TextSvgLayer example output]
