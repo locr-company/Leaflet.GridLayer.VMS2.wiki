@@ -106,7 +106,7 @@ const svgLayer = new SvgLayer(rawSvg);
 console.log(svgLayer.getSvgSource()); // prints the rawSvg string.
 ----
 
-= TextSvglayer
+= TextSvgLayer
 
 A SvgLayer where you can add text.
 
@@ -128,19 +128,19 @@ export class TextSvgLayer extends SvgLayer {
 |text
 |string
 |yes
-|'Hello World!'
+|`'Hello World!'`
 |The text to display.
 
 |x
 |string or number
 |yes
-|100, '50%', '5cm', '10in'
+|`100`, `'50%'`, `'5cm'`, `'10in'`
 |The x-coordinate of the text. This can be a number or a string with a percentage or unit.
 
 |y
 |string or number
 |yes
-|200, '50%', '5cm', '10in'
+|`200`, `'50%'`, `'5cm'`, `'10in'`
 |The y-coordinate of the text. This can be a number or a string with a percentage or unit.
 
 |[key]
