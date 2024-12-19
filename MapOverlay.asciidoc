@@ -116,48 +116,21 @@ image::https://github.com/user-attachments/assets/ceed6dcc-c449-4eed-bd95-ad4b02
 
 A basic SvgLayer where you can add raw SVG code.
 
-== constructor
+== Declaration
 
-[source,js]
+[source,ts]
 ----
-/**
- * @param {string} svgString
- */
-constructor(svgString)
-----
-
-=== Example
-
-[source,js]
-----
-import SvgLayer from 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2@main/src/MapOverlay.js';
-
-const svgLayer = new SvgLayer(`<g>
-    <defs>
-        <mask id="circle-mask">
-            <rect width="100%" height="100%" fill="white"/>
-            <circle cx="50%" cy="50%" r="30%" fill="black"/>
-        </mask>
-    </defs>
-    <rect width="100%" height="100%" fill="white" mask="url(#circle-mask)"/>
-</g>`);
-----
-
-== getSvgSource
-
-[source,js]
-----
-/**
- * @returns {string}
- */
-getSvgSource()
+export class SvgLayer {
+    constructor(svgString: string);
+    getSvgSource(): string;
+}
 ----
 
 === Example
 
 [source,js]
 ----
-import SvgLayer from 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2@main/src/MapOverlay.js';
+import { SvgLayer } from 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2@main/src/MapOverlay.js';
 
 const rawSvg = `<g>
     <defs>
@@ -169,5 +142,40 @@ const rawSvg = `<g>
     <rect width="100%" height="100%" fill="white" mask="url(#circle-mask)"/>
 </g>`;
 const svgLayer = new SvgLayer(rawSvg);
+
 console.log(svgLayer.getSvgSource()); // prints the rawSvg string.
 ----
+
+= TextSvglayer
+
+A SvgLayer where you can add text.
+
+== Declaration
+
+[source,ts]
+----
+export class TextSvgLayer extends SvgLayer {
+    constructor(textInfo: {text: string, x: string|number, y: string|number, [key: string]: any});
+}
+----
+
+=== Example
+
+[source,js]
+----
+import { TextSvgLayer } from 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2@main/src/MapOverlay.js';
+
+/**
+ * You can use any SVG text attributes here, that are allowed for the SVG text-element.
+ */
+const textSvgLayer = new TextSvgLayer({
+    text: 'Hello World!\nHow are you?',
+    'font-size': '64pt',
+    'text-anchor': 'middle',
+    'dominant-baseline': 'middle',
+    x: '50%',
+    y: '85%'
+});
+----
+
+For all available attributes, see link:https://developer.mozilla.org/en-US/docs/Web/SVG/Element/text#Attributes[window=_blank] or link:https://www.w3.org/TR/SVG/text.html#TextProperties[window=_blank]
