@@ -119,6 +119,37 @@ export class TextSvgLayer extends SvgLayer {
 }
 ----
 
+=== constructor textInfo object structure
+
+[cols="1,1,1,1,4", options="header"]
+|===
+|Parameter | Type| Required? | Default |Description
+
+|text
+|string
+|yes
+|
+|The text to display.
+
+|x
+|string or number
+|yes
+|
+|The x-coordinate of the text. This can be a percentage string or a number.
+
+|y
+|string or number
+|yes
+|
+|The y-coordinate of the text. This can be a percentage string or a number.
+
+|[key]
+|any
+|no
+|
+|Any other SVG text attribute. For example, 'font-size', 'text-anchor', 'dominant-baseline', etc.
+|===
+
 == Example
 
 [source,js]
