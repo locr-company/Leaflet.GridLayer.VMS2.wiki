@@ -20,18 +20,18 @@ export default class MapOverlay {
 
 [cols="1,1,1,1,4", options="header"]
 |===
-|Parameter | Type| Required? | Default |Description
+|Parameter | Type| Required? | Example |Description
 
 |width
 |number
 |yes
-|
+|`2480`
 |The width of the map in pixels.
 
 |height
 |number
 |yes
-|
+|`3508`
 |The height of the map in pixels.
 |===
 
