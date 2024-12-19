@@ -4,17 +4,19 @@
 
 The MapOverlay class is needed to display an overlay on a locrMAP.
 
-== constructor
+== Declaration
 
-[source,js]
+[source,ts]
 ----
-/**
- * @param {{width: number, height: number}} mapData
- */
-constructor(mapData)
+export default class MapOverlay {
+    constructor(mapData: {width: number, height: number});
+    get width(): number;
+    get height(): number;
+    add(layer: SvgLayer): void;
+}
 ----
 
-=== mapData object structure
+=== constructor mapData object structure
 
 [cols="1,1,1,1,4", options="header"]
 |===
@@ -33,49 +35,7 @@ constructor(mapData)
 |The height of the map in pixels.
 |===
 
-=== Example
-
-[source,js]
-----
-import MapOverlay from 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2@main/src/MapOverlay.js';
-import PrintFormat from 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2@main/src/PrintFormat.js';
-
-const dinA4CM = new PrintFormat({width: 21, height: 29.7, unitType: 'cm'});
-const mapOverlay = new MapOverlay(dinA4CM.getSize());
-----
-
-== add
-
-[source,js]
-----
-/**
- * @param {SvgLayer} layer
- */
-add(layer)
-----
-
-=== Example
-
-[source,js]
-----
-import MapOverlay, { SvgLayer } from 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2@main/src/MapOverlay.js';
-import PrintFormat from 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2@main/src/PrintFormat.js';
-
-const dinA4CM = new PrintFormat({width: 21, height: 29.7, unitType: 'cm'});
-const mapOverlay = new MapOverlay(dinA4CM.getSize());
-const svgLayer = new SvgLayer(`<g>
-    <defs>
-        <mask id="circle-mask">
-            <rect width="100%" height="100%" fill="white"/>
-            <circle cx="50%" cy="50%" r="30%" fill="black"/>
-        </mask>
-    </defs>
-    <rect width="100%" height="100%" fill="white" mask="url(#circle-mask)"/>
-</g>`);
-mapOverlay.add(svgLayer);
-----
-
-== Applying the MapOverlay to a locrMAP
+== Example
 
 [source,js]
 ----
@@ -126,7 +86,7 @@ export class SvgLayer {
 }
 ----
 
-=== Example
+== Example
 
 [source,js]
 ----
@@ -159,7 +119,7 @@ export class TextSvgLayer extends SvgLayer {
 }
 ----
 
-=== Example
+== Example
 
 [source,js]
 ----
