@@ -163,7 +163,7 @@ export class TextSvgLayer extends SvgLayer {
 |any
 |no
 |
-|Any other SVG text attribute. For example, 'font-size', 'text-anchor', 'dominant-baseline', etc.
+|Any other SVG text attribute. For example, 'font-size', 'text-anchor', 'dominant-baseline' etc.
 |===
 
 == Example
@@ -190,3 +190,71 @@ For all available attributes, see link:https://developer.mozilla.org/en-US/docs/
 == Example output
 
 image::https://github.com/user-attachments/assets/a8030630-61be-4acc-b5b0-61cf9890fea3[TextSvgLayer example output]
+
+= ImageSvgLayer
+
+A SvgLayer where you can add an image.
+
+== Declaration
+
+[source,ts]
+----
+export class ImageSvgLayer extends SvgLayer {
+    constructor(imageInfo: {href: string, x: string|number, y: string|number, [key: string]: any});
+}
+----
+
+=== constructor imageInfo object structure
+
+[cols="1,1,1,1,4", options="header"]
+|===
+|Parameter | Type| Required? | Example |Description
+
+|href
+|string
+|yes
+|`cup_of_coffee.jpeg`
+|The URL of the image to display.
+
+|x
+|string or number
+|yes
+|`100`, `'50%'`, `'5cm'`, `'10in'`
+|The x-coordinate of the image. This can be a number or a string with a percentage or unit.
+
+|y
+|string or number
+|yes
+|`200`, `'50%'`, `'5cm'`, `'10in'`
+|The y-coordinate of the image. This can be a number or a string with a percentage or unit.
+
+|[key]
+|any
+|no
+|
+|Any other SVG image attribute. For example, 'width', 'height' etc.
+|===
+
+== Example
+
+[source,js]
+----
+import { ImageSvgLayer } from 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2@main/src/MapOverlay.js';
+
+/**
+ * You can use any SVG image attributes here, that are allowed for the SVG image-element.
+ */
+const imageSvgLayer = new ImageSvgLayer({
+    href: 'cup_of_coffee.jpeg',
+    width: '100',
+    height: '100',
+    x: '50%',
+    y: '50%'
+});
+----
+
+For all available attributes, see link:https://developer.mozilla.org/en-US/docs/Web/SVG/Element/image#Attributes[window=_blank] or link:https://www.w3.org/TR/SVG/embedded.html#ImageElement[window=_blank]
+
+== Example output
+
+image::https://github.com/user-attachments/assets/80afb2ff-3a6d-4305-b0c0-465bc0cc8448[ImageSvgLayer example output]
