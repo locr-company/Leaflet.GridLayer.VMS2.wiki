@@ -127,59 +127,6 @@ As an example for the correct `width` and `height` parameters to create a printa
 
 **Note:** The bounding box area is always within the rectangle defined by `width` and `height`. 
 
-
-
-### PrintFormat
-
-The `PrintFormat` object describes a print format to be used for the map display. The map display within the Leaflet container will be scaled in respect to the print format when this object is added to the map layer creation options.
-
-#### Constructor
-
-```js
-const printFormat = new PrintFormat({ <options> })
-```
-
-| Option | Type | Default | Description |
-| :- | :- | :- | :- |
-| `width` | Number | | The width of the print map in `unitType` units. |
-| `height` | Number | | The height of the print map in `unitType` units. |
-| `unitType` | String | `'px'` | Unit type of typographic measurement defined by `width` and `height`. Allowed unit types are `'px', 'in', 'cm', 'mm', 'pt', 'pc'`. |
-
-#### Methods
-
-| Method | Returns | Description |
-| :- | :- | :- |
-| `getSize()` | `{ width, height, dpi }` | Returns the print size in `px` units including the `dpi` resolution. |
-
-
-
-### MapOverlay
-
-The `MapOverlay` object can be used for adding overlay layers like text, images and graphic objects atop of the map.
-
-#### Constructor
-
-```js
-const MapOverlay = new MapOverlay({ <options> })
-```
-
-| Option | Type | Default | Description |
-| :- | :- | :- | :- |
-| `width` | Number | | The width of the overlay in pixels. |
-| `height` | Number | | The height of the overlay in pixels. |
-
-#### Methods
-
-| Method | Returns | Description |
-| :- | :- | :- |
-| `add(<MapOverlayLayer> mapOverlayLayer)` | | |
-
-
-
-
-
-
-
 ## Map styles
 
 ### locr styles
