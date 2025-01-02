@@ -36,7 +36,9 @@ export default class MapOverlay {
 |The height of the map in pixels.
 |===
 
-== Example
+== Examples
+
+=== Basic usage
 
 [source,js]
 ----
@@ -61,13 +63,36 @@ const svgLayer = new SvgLayer(`<g>
     </defs>
     <rect width="100%" height="100%" fill="white" mask="url(#circle-mask)"/>
 </g>`);
+mapOverlay.add(svgLayer);
+
+vms2Layer.setPrintFormat(dinA4CM);
+vms2Layer.setMapOverlay(mapOverlay);
+
+vms2Layer.addTo(map);
+----
+
+=== addOrReplace
+
+[source,js]
+----
+import 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2/src/Leaflet.GridLayer.VMS2.js';
+import MapOverlay, { TextSvgLayer } from 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2@main/src/MapOverlay.js';
+import PrintFormat from 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2@main/src/PrintFormat.js';
+
+const map = L.map('map').setView([52.27644, 10.53452], 15);
+const vms2Layer = L.gridLayer.vms2({
+    accessKey: '12345678-abcd-ef12-3456-7890abcdef12',
+    style: '4203'
+});
+
+const dinA4CM = new PrintFormat({width: 21, height: 29.7, unitType: 'cm'});
+const mapOverlay = new MapOverlay(dinA4CM.getSize());
 const textSvgLayer = new TextSvgLayer({
     id: 'my-text',
     text: 'Hello World!',
     x: '50%',
     y: '85%'
 });
-mapOverlay.add(svgLayer);
 mapOverlay.add(textSvgLayer);
 
 const newTextSvgLayer = new TextSvgLayer({
