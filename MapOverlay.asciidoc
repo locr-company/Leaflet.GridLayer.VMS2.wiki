@@ -315,3 +315,66 @@ For all available attributes, see link:https://developer.mozilla.org/en-US/docs/
 == Example output
 
 image::https://github.com/user-attachments/assets/80afb2ff-3a6d-4305-b0c0-465bc0cc8448[ImageSvgLayer example output]
+
+= PoiLayer
+
+A POI which is an icon placed on a specific geographical location.
+
+== Declaration
+
+[source,ts]
+----
+export class PoiLayer {
+    constructor(poiData: {iconData: { iconUrl: string, iconSize: [number, number], iconAnchor: [number, number] }, latitude: number, longitude: number});
+    getPoiData(): { iconUrl: string, iconSize: [number, number], iconAnchor: [number, number] }, latitude: number, longitude: number};
+}
+----
+
+== Example
+
+[source,js]
+----
+import { PoiLayer } from 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2@main/src/MapOverlay.js';
+
+const mapOverlay = new MapOverlay(printFormat.getSize());
+const poiData = {
+  iconData: {
+    iconUrl: 'https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon.png', 
+    iconSize: [25, 41],
+    iconAnchor: [12.5, 41]
+  },
+  latitude: 52.27645,
+  longitude: 10.53453
+}
+const poiLayer = new PoiLayer(poiData);
+mapOverlay.add(poiLayer);
+----
+
+=== constructor poiData object structure
+
+[cols="1,1,1,1,4", options="header"]
+|===
+|Parameter | Type | Required? | Example |Description
+
+|iconData
+|object
+|yes
+|{iconUrl: 'icon.png', iconSize: [25, 41], iconAnchor: [12.5, 41]}
+|See https://leafletjs.com/reference.html#icon-option
+
+|latitude
+|number
+|yes
+|52.27645
+|The latitude of the POI.
+
+|longitude
+|number
+|yes
+|10.53453
+|The longitude of the POI.
+|===
+
+== Example output
+
+
