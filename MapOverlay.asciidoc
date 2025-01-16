@@ -404,5 +404,6 @@ mapOverlay.add(poi1Layer)
 |===
 
 == Example output
+
 image::https://github.com/user-attachments/assets/687e37e9-316b-44ae-b327-34bf65578e82[`PoiLayer` example output]
 
