@@ -226,8 +226,10 @@ export class TextSvgLayer extends SvgLayer {
 |any
 |no
 |
-|Any other SVG text attribute. For example, 'font-size', 'text-anchor', 'dominant-baseline' etc.
+|Any other SVG text attribute. For example, `'font-size'`, `'text-anchor'`, `'dominant-baseline'` etc.
 |===
+
+For a list of valid attributes, see link:https://developer.mozilla.org/en-US/docs/Web/SVG/Element/text#Attributes[window=_blank] or link:https://www.w3.org/TR/SVG/text.html#TextProperties[window=_blank]
 
 == Example
 
@@ -248,8 +250,6 @@ const textSvgLayer = new TextSvgLayer({
     'font-family': 'Nabla'
 });
 ----
-
-For a list of valid attributes, see link:https://developer.mozilla.org/en-US/docs/Web/SVG/Element/text#Attributes[window=_blank] or link:https://www.w3.org/TR/SVG/text.html#TextProperties[window=_blank]
 
 Note that the font family `'Nabla'` needs to be defined in a separate `SvgLayer` like in this example:
 
