@@ -1,8 +1,8 @@
 :doctype: book
 
-= MapOverlay
+= `MapOverlay`
 
-The MapOverlay class is needed to display an overlay on a locrMAP.
+The `MapOverlay` class is needed to display an overlay on a locrMAP.
 
 == Declaration
 
@@ -18,19 +18,19 @@ export default class MapOverlay {
 }
 ----
 
-=== constructor mapData object structure
+=== Constructor `mapData` object structure
 
 [cols="1,1,1,1,4", options="header"]
 |===
-|Parameter | Type| Required? | Example |Description
+|Parameter | Type| Required? | Example | Description
 
-|width
+|`width`
 |number
 |yes
 |`2480`
 |The width of the map in pixels.
 
-|height
+|`height`
 |number
 |yes
 |`3508`
@@ -72,7 +72,7 @@ vms2Layer.setMapOverlay(mapOverlay);
 vms2Layer.addTo(map);
 ----
 
-=== addOrReplace
+=== Using `addOrReplace()`
 
 [source,js]
 ----
@@ -110,7 +110,7 @@ vms2Layer.setMapOverlay(mapOverlay);
 vms2Layer.addTo(map);
 ----
 
-=== replaceTextContent
+=== Using `replaceTextContent()`
 
 [source,js]
 ----
@@ -141,9 +141,9 @@ vms2Layer.setMapOverlay(mapOverlay);
 vms2Layer.addTo(map);
 ----
 
-= SvgLayer
+= `SvgLayer`
 
-A basic SvgLayer where you can add raw SVG code.
+A basic `SvgLayer` where you can add raw SVG code.
 
 == Declaration
 
@@ -179,9 +179,9 @@ console.log(svgLayer.getSvgSource()); // prints the rawSvg string.
 
 image::https://github.com/user-attachments/assets/ceed6dcc-c449-4eed-bd95-ad4b0264c942[MapOverlay example output]
 
-= TextSvgLayer
+= `TextSvgLayer`
 
-A SvgLayer where you can add text.
+A `SvgLayer` where you can add text.
 
 == Declaration
 
@@ -192,31 +192,37 @@ export class TextSvgLayer extends SvgLayer {
 }
 ----
 
-=== constructor textInfo object structure
+=== Constructor `textInfo` object structure
 
 [cols="1,1,1,1,4", options="header"]
 |===
 |Parameter | Type| Required? | Example |Description
 
-|text
+|`'text'`
 |string
 |yes
 |`'Hello World!'`
 |The text to display.
 
-|x
+|`'x'`
 |string or number
 |yes
 |`100`, `'50%'`, `'5cm'`, `'10in'`
 |The x-coordinate of the text. This can be a number or a string with a percentage or unit.
 
-|y
+|`'y'`
 |string or number
 |yes
 |`200`, `'50%'`, `'5cm'`, `'10in'`
 |The y-coordinate of the text. This can be a number or a string with a percentage or unit.
 
-|[key]
+|`'font-family'`
+|string
+|yes
+|`'Nabla'`
+|The SVG font family property as been described here: https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial/Texts.
+
+|`[key]`
 |any
 |no
 |
@@ -233,24 +239,46 @@ import { TextSvgLayer } from 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.G
  * You can use any SVG text attributes here, that are allowed for the SVG text-element.
  */
 const textSvgLayer = new TextSvgLayer({
-    text: 'Hello World!\nHow are you?',
+    'text': 'Hello World!\nHow are you?',
     'font-size': '64pt',
     'text-anchor': 'middle',
     'dominant-baseline': 'middle',
-    x: '50%',
-    y: '85%'
+    'x': '50%',
+    'y': '85%',
+    'font-family': 'Nabla'
 });
 ----
 
-For all available attributes, see link:https://developer.mozilla.org/en-US/docs/Web/SVG/Element/text#Attributes[window=_blank] or link:https://www.w3.org/TR/SVG/text.html#TextProperties[window=_blank]
+For a list of valid attributes, see link:https://developer.mozilla.org/en-US/docs/Web/SVG/Element/text#Attributes[window=_blank] or link:https://www.w3.org/TR/SVG/text.html#TextProperties[window=_blank]
+
+Note that the font family `'Nabla'` needs to be defined in a separate `SvgLayer` like in this example:
+
+[source,js]
+----
+const textStylesSvgLayer = new MapOverlay.SvgLayer(`
+    <defs>
+        <style type="text/css">
+            @font-face {
+                font-family: 'Nabla';
+                font-style: normal;
+                font-weight: 400;
+                font-display: swap;
+                src: url('https://fonts.gstatic.com/s/nabla/v10/j8_D6-LI0Lvpe7Makz5UhJt9C3uqg_X_75gyGS4jAxsNIjrRBRdeFQx8.woff2') format('woff2');
+                unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+            }                        
+        </style>
+    </defs>
+`)
+mapOverlay.add(textStylesSvgLayer)
+----
 
 == Example output
 
 image::https://github.com/user-attachments/assets/a8030630-61be-4acc-b5b0-61cf9890fea3[TextSvgLayer example output]
 
-= ImageSvgLayer
+= `ImageSvgLayer`
 
-A SvgLayer where you can add an image.
+A `SvgLayer` where you can add an image.
 
 == Declaration
 
@@ -261,31 +289,31 @@ export class ImageSvgLayer extends SvgLayer {
 }
 ----
 
-=== constructor imageInfo object structure
+=== Constructor `imageInfo` object structure
 
 [cols="1,1,1,1,4", options="header"]
 |===
 |Parameter | Type| Required? | Example |Description
 
-|href
+|`'href'`
 |string
 |yes
 |`cup_of_coffee.jpeg`
 |The URL of the image to display.
 
-|x
+|`'x'`
 |string or number
 |yes
 |`100`, `'50%'`, `'5cm'`, `'10in'`
 |The x-coordinate of the image. This can be a number or a string with a percentage or unit.
 
-|y
+|`'y'`
 |string or number
 |yes
 |`200`, `'50%'`, `'5cm'`, `'10in'`
 |The y-coordinate of the image. This can be a number or a string with a percentage or unit.
 
-|[key]
+|`'[key]'`
 |any
 |no
 |
@@ -316,9 +344,9 @@ For all available attributes, see link:https://developer.mozilla.org/en-US/docs/
 
 image::https://github.com/user-attachments/assets/80afb2ff-3a6d-4305-b0c0-465bc0cc8448[ImageSvgLayer example output]
 
-= PoiLayer
+= `PoiLayer`
 
-A POI which is an icon placed on a specific geographical location.
+A "point of interest" (POI) which is an icon placed on a specific geographical location.
 
 == Declaration
 
@@ -350,28 +378,28 @@ const poiLayer = new PoiLayer(poiData);
 mapOverlay.add(poiLayer);
 ----
 
-=== constructor poiData object structure
+=== Constructor `poiData` object structure
 
 [cols="1,1,1,1,4", options="header"]
 |===
 |Parameter | Type | Required? | Example |Description
 
-|iconData
+|`iconData`
 |object
 |yes
-|{iconUrl: 'icon.png', iconSize: [25, 41], iconAnchor: [12.5, 41]}
+|`{ iconUrl: 'icon.png', iconSize: [25, 41], iconAnchor: [12.5, 41] }`
 |See https://leafletjs.com/reference.html#icon-option
 
-|latitude
+|`latitude`
 |number
 |yes
-|52.27645
+|`52.27645`
 |The latitude of the POI.
 
-|longitude
+|`longitude`
 |number
 |yes
-|10.53453
+|`10.53453`
 |The longitude of the POI.
 |===
 
