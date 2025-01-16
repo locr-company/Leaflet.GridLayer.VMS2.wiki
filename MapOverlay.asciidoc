@@ -339,7 +339,7 @@ const imageSvgLayer = new ImageSvgLayer({
 });
 ----
 
-For all available attributes, see link:https://developer.mozilla.org/en-US/docs/Web/SVG/Element/image#Attributes[window=_blank] or link:https://www.w3.org/TR/SVG/embedded.html#ImageElement[window=_blank]
+For an attributes overview, see link:https://developer.mozilla.org/en-US/docs/Web/SVG/Element/image#Attributes[window=_blank] or link:https://www.w3.org/TR/SVG/embedded.html#ImageElement[window=_blank]
 
 == Example output
 
@@ -363,20 +363,19 @@ export class PoiLayer {
 
 [source,js]
 ----
-import { PoiLayer } from 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2@main/src/MapOverlay.js';
-
-const mapOverlay = new MapOverlay(printFormat.getSize());
 const poiData = {
-  iconData: {
-    iconUrl: 'https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon.png', 
-    iconSize: [25, 41],
-    iconAnchor: [12.5, 41]
-  },
-  latitude: 52.27645,
-  longitude: 10.53453
+    id: 'poi',
+    iconData: {
+        iconUrl: './pin.png',
+        iconSize: [81 / 2, 119 / 2], // 81, 119
+        iconAnchor: [81 / 2 / 2, 109 / 2],
+    },
+    latitude: 28.420155543282238,
+    longitude: -14.01320409508667,
 }
-const poiLayer = new PoiLayer(poiData);
-mapOverlay.add(poiLayer);
+
+const poiLayer = new MapOverlay.PoiLayer(poiData)
+mapOverlay.add(poi1Layer)
 ----
 
 === Constructor `poiData` object structure
