@@ -274,6 +274,8 @@ mapOverlay.add(textStylesSvgLayer)
 
 == Example output
 
+image::https://github.com/user-attachments/assets/6f161b3a-81b1-406c-b6a3-3ab653d4f407[TextSvgLayer example output]
+
 image::https://github.com/user-attachments/assets/a8030630-61be-4acc-b5b0-61cf9890fea3[TextSvgLayer example output]
 
 = `ImageSvgLayer`
