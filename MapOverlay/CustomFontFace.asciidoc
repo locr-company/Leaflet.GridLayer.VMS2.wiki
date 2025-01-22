@@ -1,0 +1,36 @@
+= `CustomFontFace`
+
+A custom font face to use for rendering text. If the font is not available, the default font will be used.
+
+== Declaration
+
+[source,ts]
+----
+export class CustomFontFace {
+    constructor(family: string, source: string, descriptors: FontFaceDescriptors?);
+    buildCssFontFace(): string;
+}
+----
+
+== Example
+
+[source,js]
+----
+import PrintFormat from 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2@main/src/PrintFormat.js';
+import MapOverlay, { CustomFontFace } from 'https://cdn.jsdelivr.net/gh/locr-company/Leaflet.GridLayer.VMS2@main/src/MapOverlay.js';
+
+const dinA4CM = new PrintFormat({width: 21, height: 29.7, unitType: 'cm'});
+const mapOverlay = new MapOverlay(dinA4CM.getSize());
+
+const nablaFontFace = new CustomFontFace(
+    'Nabla',
+    'https://fonts.gstatic.com/s/nabla/v10/j8_D6-LI0Lvpe7Makz5UhJt9C3uqg_X_75gyGS4jAxsNIjrRBRdeFQx8.woff2',
+    {
+        style: 'normal',
+        weight: '400',
+        display: 'swap',
+        unicodeRange: 'U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD'
+    }
+);
+mapOverlay.addFontFace(nablaFontFace);
+----
